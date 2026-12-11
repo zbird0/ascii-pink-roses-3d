@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+out/
+src/out/
+*.mp4
+!media/*.mp4
+.DS_Store
