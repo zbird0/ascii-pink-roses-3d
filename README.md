@@ -1,3 +1,7 @@
+![Animated project preview](preview.gif)
+
+[Watch the full MP4](preview.mp4)
+
 # Pink Roses 3D — ASCII Animation
 
 <p align="center">
